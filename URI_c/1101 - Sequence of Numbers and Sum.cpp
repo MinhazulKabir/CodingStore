@@ -3,7 +3,7 @@ using namespace std;
 int main()
 {
     int a,b,i,sum;
-    while(scanf("%d%d",&a,&b) && a>0 &&b>0)
+    while(scanf("%d%d",&a,&b)==2 && a>0 &&b>0)
     {
         sum=0;
         if(a>b)

@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# C / C++ compiled outputs & debug symbols
+*.out
+*.exe
+*.o
+*.obj
+*.dSYM/
+a.out
+
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*~

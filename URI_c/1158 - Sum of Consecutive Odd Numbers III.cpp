@@ -2,14 +2,14 @@
 using namespace std;
 int main()
 {
-    int a,b,n,d,sum;
+    int a,b,n,sum;
     scanf("%d",&n);
     int i,j;
     for(i=1; i<=n; i++)
     {
         scanf("%d%d",&a,&b);
         sum=0;
-        if(a%2==1)
+        if(a%2!=0)
         {
             for(j=0; j<b; j++)
             {

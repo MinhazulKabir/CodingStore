@@ -2,7 +2,7 @@
 using namespace std;
 int main()
 {
-    long int i,n,c,b;
+    long int i,n,c;
     float a;
     scanf("%ld",&n);
     for(i=0; i<n; i++)

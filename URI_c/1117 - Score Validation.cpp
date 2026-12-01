@@ -4,9 +4,9 @@ int main()
 {
     int c=0;
     double sum=0,n,avg;
-    while(scanf("%lf",&n))
+    while(scanf("%lf",&n)==1)
     {
-        if(n>0 && n<=10)
+        if(n>=0 && n<=10)
         {
             c++;
             sum+=n;

@@ -21,7 +21,8 @@ printf("Total: %d cobaias\n", soma);
  printf("Total de coelhos: %d\n", c);
  printf("Total de ratos: %d\n", r);
  printf("Total de sapos: %d\n", s);
- printf("Percentual de coelhos: %.2f %\n", (float)c * 100.0 / soma);
- printf("Percentual de ratos: %.2f %\n", (float)r * 100.0 / soma);
- printf("Percentual de sapos: %.2f %\n", (float)s * 100.0 / soma);
+ printf("Percentual de coelhos: %.2f %%\n", (float)c * 100.0 / soma);
+ printf("Percentual de ratos: %.2f %%\n", (float)r * 100.0 / soma);
+ printf("Percentual de sapos: %.2f %%\n", (float)s * 100.0 / soma);
+ return 0;
 }

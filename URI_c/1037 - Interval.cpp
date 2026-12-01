@@ -15,5 +15,5 @@ int main()
     if(a<0 || a>100)
         printf("Fora de intervalo\n");
 
-        return 0;
+    return 0;
 }

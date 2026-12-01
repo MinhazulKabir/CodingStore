@@ -8,7 +8,7 @@ int main()
 
     scanf("%d %d %d %d",&a,&b,&c,&d);
 
-    if(b>c&&d>a&&((c+d)>(a+b))&&(c&&d)>=0&&a%2==0)
+    if(b>c&&d>a&&((c+d)>(a+b))&&c>0&&d>0&&a%2==0)
 
     {
 

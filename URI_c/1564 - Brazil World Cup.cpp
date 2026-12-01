@@ -2,7 +2,7 @@
 using namespace std;
 int main()
 {
-    int i,j,n;
+    int n;
     while(scanf("%d",&n)!=EOF)
     {
         if(n==0)

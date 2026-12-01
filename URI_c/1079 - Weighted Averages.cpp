@@ -4,7 +4,7 @@ int main()
 {
     int n,i;
     scanf("%d",&n);
-    double a,b,c,avg=0,sum=0;
+    double a,b,c;
     for(i=0;i<n;i++)
     {
         scanf("%lf%lf%lf",&a,&b,&c);

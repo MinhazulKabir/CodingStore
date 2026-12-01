@@ -3,7 +3,7 @@ using namespace std;
 int main()
 {
     int Alcohol=0, Gasoline=0, Diesel=0,n;
-    while(scanf("%d",&n) && n!=4)
+    while(scanf("%d",&n)==1 && n!=4)
     {
         if(n==1)
         {

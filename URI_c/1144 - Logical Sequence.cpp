@@ -2,7 +2,7 @@
 using namespace std;
 int main()
 {
-    int n,a,i,f=0,j;
+    int a,j;
     scanf("%d",&a);
     for(j=1; j<=a; j++)
     {

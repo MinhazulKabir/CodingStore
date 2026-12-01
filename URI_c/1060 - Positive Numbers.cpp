@@ -2,7 +2,7 @@
 using namespace std;
 int main()
 {
-    double a,b,c,d,e,f;
+    double a;
     int i,n=0;
     for(i=0;i<6;i++)
     {

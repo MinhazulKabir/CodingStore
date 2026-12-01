@@ -4,7 +4,7 @@ int main()
 {
     //short n;
     int p,q,d,page;
-    while(scanf("%d",&q)&q!=0)
+    while(scanf("%d",&q)==1 && q!=0)
     {
         scanf("%d%d",&d,&p);
         page=(q*d*p)/(p-q);

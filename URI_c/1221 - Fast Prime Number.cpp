@@ -3,13 +3,15 @@ using namespace std;
 int main()
 {
 
-    int a,b,c,i,f,j;
+    int a,i,f,j;
     long long int n;
     scanf("%lld",&n);
     for(i=0;i<n;i++)
     {
         f=1;
         scanf("%d",&a);
+        if(a<=1)
+            f=0;
         for(j=2;j<=sqrt(a);j++)
         {
             if(a%j==0)

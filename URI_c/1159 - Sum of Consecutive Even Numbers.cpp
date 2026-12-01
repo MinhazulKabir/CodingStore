@@ -2,8 +2,8 @@
 using namespace std;
 int main()
 {
-    int a,b,n,d,sum,i,j;
-    while(scanf("%d",&n) && n!=0)
+    int n,sum,i;
+    while(scanf("%d",&n)==1 && n!=0)
     {
         sum=0;
         if(n%2!=0)

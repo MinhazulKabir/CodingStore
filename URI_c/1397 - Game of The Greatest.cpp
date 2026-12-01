@@ -3,7 +3,7 @@ using namespace std;
 int main()
 {
     int a,b,c1,c2,n;
-    while(scanf("%d",&n) && n!=0)
+    while(scanf("%d",&n)==1 && n!=0)
     {
         c1=0,c2=0;
         while(n!=0)

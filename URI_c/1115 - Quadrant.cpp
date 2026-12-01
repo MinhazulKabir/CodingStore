@@ -4,7 +4,7 @@ int main()
 {
 
     int a,b;
-    while(scanf("%d %d",&a,&b) && a!=0 && b!=0)
+    while(scanf("%d %d",&a,&b)==2 && a!=0 && b!=0)
     {
         if(a>0 && b>0)
         {
