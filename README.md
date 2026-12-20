@@ -1,16 +1,17 @@
 # CodingStore
 
-A curated personal archive of **beecrowd** *(formerly URI Online Judge)* competitive programming solutions in **C / C++** and **Python 3**, alongside **Cisco Packet Tracer** computer networking labs.
+A unified, well-structured **Computer Science, Competitive Programming & Networking** archive by **Minhazul Kabir** — featuring portable **C11, C++17, Java 17 & Python 3** implementations, Bengali + English study notes, **Cisco Packet Tracer** labs, curated PDF textbooks, and a zero-dependency automated verification suite.
 
 ---
 
 ## Repository Overview
 
-| Directory | Contents | Documentation |
-| :--- | :--- | :--- |
-| [`URI_c/`](URI_c/) | **115** C/C++ solutions (`.cpp`) across Beginner, Ad-Hoc, Mathematics, and Strings | [URI_c/README.md](URI_c/README.md) |
-| [`URI_python/`](URI_python/) | **1** Jupyter Notebook ([`1000-1037.ipynb`](URI_python/1000-1037.ipynb)) with **25** Python 3 solutions (`1000–1021`, `1035–1037`) | [URI_python/README.md](URI_python/README.md) |
-| [`CISCO_packetTracer/`](CISCO_packetTracer/) | **8** `.pkt` topology & routing labs + **3** `.txt` Cisco IOS CLI configuration notes | [CISCO_packetTracer/README.md](CISCO_packetTracer/README.md) |
+| Pillar | Directory | Highlights | Documentation |
+| :--- | :--- | :--- | :--- |
+| **Competitive Programming** | [`competitive-programming/beecrowd/`](competitive-programming/beecrowd/) | **115** portable C++17 solutions + **25** Python 3 notebook solutions (`1000–2006`) | [beecrowd README](competitive-programming/beecrowd/README.md) |
+| **Computer Science & DSA** | [`computer-science/`](computer-science/) | **19** runnable programs (11 C11, 1 C++17, 7 Java) + Bengali/English notes & roadmap | [CS README](computer-science/README.md) |
+| **Networking Labs** | [`networking/cisco-packet-tracer/`](networking/cisco-packet-tracer/) | **8** `.pkt` topology & routing simulations + **3** Cisco IOS CLI reference guides | [Packet Tracer README](networking/cisco-packet-tracer/README.md) |
+| **Books & Resources** | [`resources/`](resources/) | **7** reference PDF textbooks/guides + curated Bangla & English learning links | [Resources README](resources/README.md) |
 
 ---
 
@@ -18,82 +19,96 @@ A curated personal archive of **beecrowd** *(formerly URI Online Judge)* competi
 
 ```text
 CodingStore/
-├── README.md
-├── .gitignore
-├── CISCO_packetTracer/
-│   ├── README.md
-│   ├── BusTopology.pkt
-│   ├── StarTopology.pkt
-│   ├── RingTopology.pkt
-│   ├── MeshTopology.pkt
-│   ├── HybridTopology.pkt
-│   ├── Router configuration using cisco packet tracer with shortcut techniques08.pkt
-│   ├── Router configuration using cisco packet tracer with shortcut techniques.txt
-│   ├── Static routing in cisco packet tracer09.pkt
-│   ├── Static routing in cisco packet tracer.txt
-│   ├── Router RIP Version 1 configuration using cisco packet tracer10.pkt
-│   └── Router RIP Version 1 configuration using cisco packet tracer10.txt
-├── URI_c/
-│   ├── README.md
-│   └── 1001 - Extremely Basic.cpp ... 2006 - Identifying Tea.cpp (115 files)
-└── URI_python/
-    ├── README.md
-    └── 1000-1037.ipynb
+├── README.md                              # Master repository overview & quick start
+├── Makefile                               # One-command build & verification targets
+├── .editorconfig                          # Consistent editor formatting rules
+├── .clang-format                          # C / C++ style configuration (Google-based, 4-space)
+├── .gitignore                             # macOS, C/C++, Java, Python & IDE ignore rules
+├── .github/
+│   └── workflows/
+│       └── ci.yml                         # GitHub Actions CI (Linux + macOS)
+├── scripts/
+│   └── verify.py                          # Zero-dependency compile, test & link verification suite
+├── competitive-programming/
+│   └── beecrowd/
+│       ├── README.md                      # Unified beecrowd overview (C++17 + Python 3)
+│       ├── cpp/
+│       │   ├── README.md                  # Searchable index of all 115 C++17 solutions
+│       │   ├── beginner/                  # 99 Beginner problems
+│       │   ├── ad-hoc/                    # 10 Ad-Hoc problems
+│       │   ├── mathematics/               # 5 Mathematics problems
+│       │   └── strings/                   # 1 Strings problem
+│       └── python/
+│           ├── README.md                  # Index of all 25 Python 3 solutions
+│           └── 1000-1037-beginner.ipynb   # PEP 8 Jupyter Notebook (1000–1021, 1035–1037)
+├── computer-science/
+│   ├── README.md                          # Notes, roadmap & DSA overview
+│   ├── ROADMAP.md                         # DSA checklist & Bengali real-life analogies
+│   ├── notes/
+│   │   ├── 01-pointers/README.md          # C Pointers guide (Bengali + English)
+│   │   └── 02-structures/README.md        # C Structures guide (Bengali + English)
+│   └── programs/
+│       ├── README.md                      # Program index, complexity & run commands
+│       ├── c/                             # basics, pointers, structures, data-structures (11 files)
+│       ├── cpp/                           # data-structures (Singly Linked List, Rule of Five)
+│       └── java/                          # algorithms & data-structures (7 files)
+├── networking/
+│   └── cisco-packet-tracer/
+│       ├── README.md                      # Lab index & Cisco IOS CLI cheat sheet
+│       ├── topologies/                    # Bus, Star, Ring, Mesh & Hybrid (.pkt)
+│       └── routing-labs/                  # Labs 08, 09 (Static) & 10 (RIP v1) (.pkt + .txt)
+└── resources/
+    ├── README.md                          # Textbook catalog & curated tutorials
+    └── books/                             # 7 reference PDFs (byte-for-byte untouched)
 ```
-
----
-
-## Summary of Contents
-
-### 1. Competitive Programming — C / C++ ([`URI_c/`](URI_c/))
-- **Platform:** [beecrowd](https://judge.beecrowd.com/en) *(formerly URI Online Judge)*
-- **Problems Covered:** **115** total — **99** Beginner, **10** Ad-Hoc, **5** Mathematics, and **1** Strings (`1001` through `2006`).
-- **Notes:** Solutions use `.cpp` files with `<bits/stdc++.h>`, `<iostream>`, `<cstdio>`, or `<stdio.h>` and primarily C-style `scanf` / `printf` I/O. See [URI_c/README.md](URI_c/README.md) for the complete searchable index.
-
-### 2. Competitive Programming — Python 3 ([`URI_python/`](URI_python/))
-- **Notebook:** [`URI_python/1000-1037.ipynb`](URI_python/1000-1037.ipynb)
-- **Problems Covered:** **25** Beginner problems (`1000–1021` and `1035–1037`).
-- **Notes:** All cells are updated with current beecrowd URLs and verified with Python 3. See [URI_python/README.md](URI_python/README.md) for the problem index and tutorial links.
-
-### 3. Computer Networking — Cisco Packet Tracer ([`CISCO_packetTracer/`](CISCO_packetTracer/))
-- **Topologies:** Bus, Star, Ring, Mesh, and Hybrid `.pkt` simulations.
-- **Routing & CLI Labs:** Basic router interface setup (`Lab 08`), Static Routing (`Lab 09`), and RIP Version 1 (`Lab 10`) with paired Cisco IOS CLI configuration notes.
-- **Software:** Download the latest installer via [Cisco Networking Academy Lab Downloads](https://www.netacad.com/resources/lab-downloads).
 
 ---
 
 ## Quick Start
 
-### Compile & Run C / C++ Solutions
-```bash
-cd URI_c
-g++ -std=c++17 -O2 -Wall "1001 - Extremely Basic.cpp" -o solution
-./solution
-```
-> [!TIP]
-> On macOS, Apple `clang++` does not include `<bits/stdc++.h>` by default. Install GNU GCC via Homebrew (`brew install gcc`) to compile files that use `<bits/stdc++.h>`.
+### Verify Everything in One Command
 
-### Run Python 3 Notebook
 ```bash
-jupyter lab URI_python/1000-1037.ipynb
+make check
 ```
-Or open [`URI_python/1000-1037.ipynb`](URI_python/1000-1037.ipynb) directly in VS Code with the Jupyter extension.
 
-### Open Cisco Packet Tracer Labs
-1. Install **Cisco Packet Tracer** from [NetAcad Lab Downloads](https://www.netacad.com/resources/lab-downloads).
-2. Open any `.pkt` file in [`CISCO_packetTracer/`](CISCO_packetTracer/) and inspect the matching `.txt` CLI notes.
+Or run the verification script directly without `make`:
+
+```bash
+python3 scripts/verify.py
+```
+
+`verify.py` compiles and tests all **11 C11**, **1 C++17**, **7 Java**, and **115 beecrowd C++17** files with strict warnings (`-Wall -Wextra -Wpedantic` / `-Xlint:all`), validates all **25 Python 3 notebook cells**, verifies every relative Markdown link, and checks all PDF & `.pkt` assets — placing compiled outputs strictly inside a temporary directory.
+
+### Compile & Run Individual Files
+
+```bash
+# C11
+cc -std=c11 -O2 -Wall -Wextra -Wpedantic computer-science/programs/c/data-structures/stack_int.c -o stack_int && ./stack_int
+
+# C++17 (portable on macOS Apple Clang and Linux GCC — no <bits/stdc++.h> required!)
+c++ -std=c++17 -O2 -Wall -Wextra -Wpedantic competitive-programming/beecrowd/cpp/beginner/1001_extremely_basic.cpp -o solution && ./solution
+
+# Java
+javac -Xlint:all computer-science/programs/java/algorithms/BinarySearch.java
+java -cp computer-science/programs/java/algorithms BinarySearch
+
+# Python 3 Notebook
+jupyter lab competitive-programming/beecrowd/python/1000-1037-beginner.ipynb
+```
 
 ---
 
-## What Was Updated (2026)
+## Highlights & Engineering Standards
 
-- **Platform & Resource Links:** Replaced deprecated `urionlinejudge.com.br` links with `https://judge.beecrowd.com/en`, updated Cisco Packet Tracer links to NetAcad's current lab downloads hub, updated JavaTpoint Python tutorial link to [Tpoint Tech](https://www.tpointtech.com/python-tutorial), and noted that `programmingsimplified.com` is no longer active.
-- **C/C++ Fixes (`URI_c/`):** Fixed logic, precision, and format-string bugs (`1021`, `1035`, `1036`, `1094`, `1114`, `1117`, `1158`, `1165`, `1176`, `1221`, `1542`) and resolved all `-Wall` compiler warnings across all **115** files.
-- **Python Notebook Fixes (`URI_python/`):** Fixed broken cells (`1012`, `1013`, `1016`, `1018`, `1021`, `1035`, `1036`), added missing `1037 - Interval`, removed the empty `Untitled.ipynb` scratch file, and re-verified all 25 cells on Python 3.
-- **Documentation & Hygiene:** Added complete documentation across root and module `README.md` files and added a `.gitignore`.
+- **100% Portable C++17:** Replaced GCC-only `#include <bits/stdc++.h>` across all 88 files with minimal standard headers (`<cstdio>`, `<iostream>`, `<cmath>`, `<cstdlib>`, `<string>`, `<algorithm>`). All **115/115** solutions now compile with **zero warnings** on both **macOS Apple Clang** and **Linux GCC**.
+- **Clean Naming & Layout:** Unified `kebab-case` folders, `snake_case` C/C++ files, `PascalCase` Java files, and clean descriptive names for PDFs and Packet Tracer labs (no spaces, commas, or apostrophes in paths).
+- **Bug Fixes & Hardening:** Fixed edge-case bugs in beecrowd solutions (`1043`, `1045`, `1047`, `1051`, `1052`, `1103`, `1154`, `1164`, `1165`, `1168`, `1176`, `1180`, `1221`, `1987`), precision upgrades (`1015`, `1041`, `1048`, `1094`, `1170`), `Decimal`-exact arithmetic in Python `1021`, Rule-of-Five move semantics in `singly_linked_list.cpp`, and integer-overflow guards in Java algorithms.
+- **Preserved Binary Assets:** All **7 PDF textbooks** and **8 `.pkt` topology/routing simulations** were renamed/organized with **zero content modifications** (SHA-256 verified).
+- **Automated Verification & CI:** Includes `Makefile`, `.editorconfig`, `.clang-format`, `scripts/verify.py`, and cross-platform GitHub Actions CI.
 
 ---
 
 ## Author
 
-- **Minhazul Kabir** — Original archive created April 2021; updated and documented December 2026.
+- **Minhazul Kabir** — Original archive created April 2021; restructured, modernized, verified, and documented December 2026.

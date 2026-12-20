@@ -8,11 +8,17 @@
 *.obj
 *.dSYM/
 a.out
+build/
+
+# Java compiled outputs
+*.class
+*.jar
 
 # Python & Jupyter
 __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
+.venv/
 
 # Editors / IDEs
 .vscode/
